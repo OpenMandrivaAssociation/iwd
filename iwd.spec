@@ -4,9 +4,9 @@
 Summary:	Wireless daemon for Linux
 Name:		iwd
 Version:	3.12
-Release:	1
+Release:	2
 License:	LGPLv2+
-URL:		https://lists.01.org/mailman/listinfo/iwd
+URL:		https://archive.kernel.org/oldwiki/iwd.wiki.kernel.org/
 Source0:	https://www.kernel.org/pub/linux/network/wireless/%{name}-%{version}.tar.xz
 Source1:	main.conf
 BuildRequires:	autoconf
